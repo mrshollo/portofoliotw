@@ -2,7 +2,21 @@
 
 Template portofolio modern berbasis **PHP + TailwindCSS** yang dapat digunakan siapa saja untuk membuat website portofolio pribadi dengan cepat, fleksibel, dan mudah dikustomisasi. Seluruh konten (navigasi, journey, layanan, skills, projects, hingga dokumen) disimpan dalam array PHP sehingga sangat mudah untuk diedit tanpa perlu mengubah struktur HTML utama.
 
-![Preview](https://i.imgur.com/5jwjiLF.png)
+---
+
+### 📸 Preview
+
+<div style="display: flex; gap: 12px; overflow-x: auto; padding: 10px;">
+
+  <img src="https://i.imgur.com/5jwjiLF.png" width="330">
+  <img src="https://i.imgur.com/gGjhZMj.png" width="330">
+  <img src="https://i.imgur.com/ZepFAjM.png" width="330">
+  <img src="https://i.imgur.com/2FGJNuE.png" width="330">
+  <img src="https://i.imgur.com/tMhv7c7.png" width="330">
+  <img src="https://i.imgur.com/1QrwSvb.png" width="330">
+
+</div>
+
 ---
 
 ## 🚀 Fitur Utama
